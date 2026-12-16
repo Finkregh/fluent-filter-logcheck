@@ -9,7 +9,7 @@ group :development, :test do
   gem 'brakeman', '~> 8.0'
   gem 'bundler' # , '~> 4.0' # Having this specified here requires additional steps to first update bundler itself. Sheesh.
   gem 'bundler-audit', '~> 0.8'
-  gem 'openssl', '~> 4.0.0', require: false # macOS OpenSSL compatibility
+  gem 'openssl', '~> 4.1.0', require: false # macOS OpenSSL compatibility
   gem 'rake', '~> 13.0'
   gem 'rdoc', '~> 8.0'
   gem 'redcarpet', '~> 3.6', '>= 3.6.1'
